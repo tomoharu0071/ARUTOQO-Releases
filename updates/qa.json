@@ -1,0 +1,14 @@
+{
+  "packageName": "jp.walkinggame.test.qa",
+  "channel": "qa",
+  "versionName": "0.25.57",
+  "versionCode": 115,
+  "minSupportedVersionCode": 0,
+  "forceUpdate": false,
+  "enabled": true,
+  "apkUrl": "https://github.com/tomoharu0071/ARUTOQO-Releases/releases/download/arutoqo-qa-115/ARUTOQO-qa-0.25.57-115.apk",
+  "apkSize": 72370858,
+  "sha256": "af9ddeb2279d6a05e2895b0c142b46dd0223b3e86c7cd761de6bcf3f5bd98a8d",
+  "releaseDate": "2026-12-06T00:39:48.5343606+00:00",
+  "releaseNotes": "QA only. Android in-app update verification 114 to 115.\r\n"
+}
