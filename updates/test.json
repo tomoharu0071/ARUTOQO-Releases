@@ -1,0 +1,14 @@
+{
+  "packageName": "jp.walkinggame.test",
+  "channel": "test",
+  "versionName": "0.25.91",
+  "versionCode": 149,
+  "minSupportedVersionCode": 0,
+  "forceUpdate": false,
+  "enabled": true,
+  "apkUrl": "https://github.com/tomoharu0071/ARUTOQO-Releases/releases/download/arutoqo-test-149/ARUTOQO-test-0.25.91-149.apk",
+  "apkSize": 73339718,
+  "sha256": "bee1346e58510cde6c5d6f1c06d1ddb6c31e81d4740941c0de5874ea511f900a",
+  "releaseDate": "2026-12-12T00:32:09.7194536+00:00",
+  "releaseNotes": "TOP画面の表示を修正しました。画面が小さい端末や文字を大きく設定している端末でも、靴が見やすくなります。今のアプリを上書き更新すると、靴・コイン・散歩記録を引き継げます。"
+}
