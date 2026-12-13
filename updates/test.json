@@ -1,14 +1,14 @@
 {
   "packageName": "jp.walkinggame.test",
   "channel": "test",
-  "versionName": "0.25.96",
-  "versionCode": 154,
+  "versionName": "0.25.101",
+  "versionCode": 159,
   "minSupportedVersionCode": 0,
   "forceUpdate": false,
   "enabled": true,
-  "apkUrl": "https://github.com/tomoharu0071/ARUTOQO-Releases/releases/download/arutoqo-test-154/ARUTOQO-test-0.25.96-154.apk",
-  "apkSize": 73339722,
-  "sha256": "aa6d3b53489db67333db78a4a828713015cc7aa1b024d5508c870c064a83c93d",
-  "releaseDate": "2026-12-13T06:47:16.6083058+00:00",
-  "releaseNotes": "TOP画面の靴カードの表示を修正しました。分離β検証版と同じ0.25.96です。次回から起動時に更新を見つけるとダウンロードを始めます。"
+  "apkUrl": "https://github.com/tomoharu0071/ARUTOQO-Releases/releases/download/arutoqo-test-159/ARUTOQO-test-0.25.101-159.apk",
+  "apkSize": 73356166,
+  "sha256": "b2d588a092b91dcf9b453b89e00b355f57981dc613a3c40c6647c1193370ef2e",
+  "releaseDate": "2026-12-13T15:55:54.1524564+00:00",
+  "releaseNotes": "アプリを更新します。"
 }
