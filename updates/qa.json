@@ -1,14 +1,14 @@
 {
   "packageName": "jp.walkinggame.test.qa",
   "channel": "qa",
-  "versionName": "0.25.96",
-  "versionCode": 154,
+  "versionName": "0.25.97",
+  "versionCode": 155,
   "minSupportedVersionCode": 0,
   "forceUpdate": false,
   "enabled": true,
-  "apkUrl": "https://github.com/tomoharu0071/ARUTOQO-Releases/releases/download/arutoqo-qa-154/ARUTOQO-qa-0.25.96-154.apk",
+  "apkUrl": "https://github.com/tomoharu0071/ARUTOQO-Releases/releases/download/arutoqo-qa-155/ARUTOQO-qa-0.25.97-155.apk",
   "apkSize": 73339734,
-  "sha256": "52c97281cbd60d3416e1d1beb10d33f0f249d3e463b16d888244d581e137f80c",
-  "releaseDate": "2026-12-13T06:30:25.8508108+00:00",
-  "releaseNotes": "TOP画面の靴カードが小さい画面でもつぶれないように修正しました。今後は更新を見つけると起動時にダウンロードを始めます。Androidの確認画面ではインストールを押してください。"
+  "sha256": "8ba8355f3107fdf9e3e20fac180c5934e1a43fbb998910051bb8f661cbd0ecb0",
+  "releaseDate": "2026-12-13T10:37:46.9109033+00:00",
+  "releaseNotes": "TOP画面でアプリの種類とバージョンを確認できます。分離β検証版のオンライン接続も修正しました。今後のお友達向け更新はこの分離β検証版に統一します。"
 }
