@@ -1,14 +1,14 @@
 {
   "packageName": "jp.walkinggame.test",
   "channel": "test",
-  "versionName": "0.25.101",
-  "versionCode": 159,
+  "versionName": "0.25.118",
+  "versionCode": 176,
   "minSupportedVersionCode": 0,
   "forceUpdate": false,
   "enabled": true,
-  "apkUrl": "https://github.com/tomoharu0071/ARUTOQO-Releases/releases/download/arutoqo-test-159/ARUTOQO-test-0.25.101-159.apk",
-  "apkSize": 73356166,
-  "sha256": "b2d588a092b91dcf9b453b89e00b355f57981dc613a3c40c6647c1193370ef2e",
-  "releaseDate": "2026-12-13T15:55:54.1524564+00:00",
+  "apkUrl": "https://github.com/tomoharu0071/ARUTOQO-Releases/releases/download/arutoqo-test-176/ARUTOQO-test-0.25.118-176.apk",
+  "apkSize": 78737967,
+  "sha256": "d344f87b7b72f87fe1185c47b21162b58a408516a47a4d16467cef60f6392e0c",
+  "releaseDate": "2026-12-15T09:48:14.7854377+00:00",
   "releaseNotes": "アプリを更新します。"
 }
