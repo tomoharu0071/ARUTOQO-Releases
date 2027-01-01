@@ -1,14 +1,14 @@
 {
   "packageName": "jp.walkinggame.test",
   "channel": "test",
-  "versionName": "0.25.142",
-  "versionCode": 200,
+  "versionName": "0.25.143",
+  "versionCode": 201,
   "minSupportedVersionCode": 0,
   "forceUpdate": false,
   "enabled": true,
-  "apkUrl": "https://github.com/tomoharu0071/ARUTOQO-Releases/releases/download/arutoqo-test-200/ARUTOQO-test-0.25.142-200.apk",
-  "apkSize": 78752855,
-  "sha256": "c504add4e9669e7b3b32c18da3d2a1a8979f02568bf5e88a3111f6be3689601b",
-  "releaseDate": "2026-12-31T10:24:52.6515480+09:00",
-  "releaseNotes": "今日のチャレンジの報酬表示を見やすくしました。"
+  "apkUrl": "https://github.com/tomoharu0071/ARUTOQO-Releases/releases/download/arutoqo-test-201/ARUTOQO-test-0.25.143-201.apk",
+  "apkSize": 78753387,
+  "sha256": "e646cc5ee6a3264bd131331e2469418878335f9de055c12e9a3d488277eece33",
+  "releaseDate": "2027-01-01T17:08:09.4589039+09:00",
+  "releaseNotes": "エナジーカプセルに対応しました。"
 }
